@@ -32,6 +32,10 @@ Paperサーバーで [AppleSkin](https://github.com/squeek502/AppleSkin) の隠�
 
 AppleSkin公式の通信仕様に合わせて同期しています
 
+## ダウンロード
+
+最新版は [GitHub Releases](https://github.com/ryusei-sky/appleskin-plugin/releases) からダウンロードできます
+
 ## Build
 
 ```bash
