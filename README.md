@@ -33,6 +33,10 @@ On top of that, there weren't many AppleSkin-related plugins out there, so I tho
 
 Synchronization follows AppleSkin's official communication protocol
 
+## Download
+
+Download the latest version from [GitHub Releases](https://github.com/ryusei-sky/appleskin-plugin/releases).
+
 ## Build
 
 ```bash
