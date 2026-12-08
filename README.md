@@ -35,7 +35,7 @@ Synchronization follows AppleSkin's official communication protocol
 
 ## Download
 
-Download the latest version from [GitHub Releases](https://github.com/ryusei-sky/appleskin-plugin/releases).
+Download the latest version from [GitHub Releases](https://github.com/ryusei-sky/appleskin-plugin/releases)
 
 ## Build
 
